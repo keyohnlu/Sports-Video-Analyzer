@@ -1,0 +1,31 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "storage": {
+    "rules": "storage.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "sports-video-analyzer",
+          "appId": "1:282400037135:android:28cb07009cc7df886e467a",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "sports-video-analyzer",
+          "configurations": {
+            "android": "1:282400037135:android:28cb07009cc7df886e467a",
+            "ios": "1:282400037135:ios:a1af09607dbc27446e467a",
+            "macos": "1:282400037135:ios:a1af09607dbc27446e467a",
+            "web": "1:282400037135:web:002b7799349972166e467a",
+            "windows": "1:282400037135:web:c8345a44463c2c696e467a"
+          }
+        }
+      }
+    }
+  }
+}

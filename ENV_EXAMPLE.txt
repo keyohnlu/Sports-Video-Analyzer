@@ -1,0 +1,9 @@
+Create a file named ".env" in the project root with (use your real keys; never commit .env):
+
+OPENAI_API_KEY=REPLACE_WITH_YOUR_OPENAI_API_KEY
+
+Optional (Flutter → backend URL if not http://127.0.0.1:5000):
+
+ANALYSIS_API_BASE_URL=http://127.0.0.1:5000
+
+Do not commit the .env file. It's already ignored by .gitignore.

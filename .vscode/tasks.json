@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Android: show /data free space",
+      "type": "process",
+      "command": "${env:LOCALAPPDATA}\\Android\\sdk\\platform-tools\\adb.exe",
+      "args": ["shell", "df", "-h", "/data"],
+      "presentation": { "reveal": "always", "panel": "shared" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Android: uninstall sample app (frees install slot)",
+      "type": "process",
+      "command": "${env:LOCALAPPDATA}\\Android\\sdk\\platform-tools\\adb.exe",
+      "args": ["uninstall", "com.example.sample"],
+      "presentation": { "reveal": "always", "panel": "shared" },
+      "problemMatcher": []
+    }
+  ]
+}
